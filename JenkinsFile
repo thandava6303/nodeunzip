@@ -4,7 +4,7 @@ pipeline {
     stages {
        stage('Clone Repository') {
             steps {
-             git branch: 'main', url: 'https://github.com/thandava6303/nodeapp-priacc.git'            }
+             git branch: 'main', url: 'https://github.com/thandava6303/nodeunzip.git'            }
         }
 
         stage('Check Required Tools') {
